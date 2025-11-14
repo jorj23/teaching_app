@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turo ko, Turo mo - profile</title>
+    <link rel="stylesheet" href="css/profileStyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-img">TK</div>
+                <div class="logo-text">Turo ko, Turo mo</div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="skill.html" class="nav-link">
+                        <i class="fa-solid fa-book-open nav-icon"></i>
+                        <span>My Skills</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="teaching.html" class="nav-link">
+                        <i class="fa-solid fa-graduation-cap nav-icon"></i>
+                        <span>Teaching</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-users nav-icon"></i>
+                        <span>Community</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fa-solid fa-calendar-days nav-icon"></i>
+                        <span>Sessions</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fa-solid fa-gear nav-icon"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input type="text" placeholder="Search skills, users...">
+                </div>
+                <div><a href="profile.html" class="profile-btn"><i class="fa-solid fa-user"></i></a></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="profile-header">
+            <div class="profile-top">
+                <div class="profile-image">JD</div>
+                <div class="profile-info">
+                    <h1 class="profile-name">Juan Dela Cruz</h1>
+                    <p class="profile-title">Web Developer & Guitar Teacher</p>
+                    
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">42</span>
+                            <span class="stat-label">Sessions Taught</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">38</span>
+                            <span class="stat-label">Sessions Learned</span>
+                        </div>
+                    </div>
+
+                    <div class="profile-actions">
+                        <a href="#" class="btn btn-primary">Edit Profile</a>
+                        <a href="#" class="btn btn-secondary">Share Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="sidebar">
+                <div class="card">
+                    <h2 class="card-title">Skills I Teach</h2>
+                    <div class="skill-list">
+                        <span class="skill-tag">Web Development</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Guitar</span>
+                        <span class="skill-tag">Music Theory</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 class="card-title">Skills I Want to Learn</h2>
+                    <div class="skill-list">
+                        <span class="skill-tag">Graphic Design</span>
+                        <span class="skill-tag">Photography</span>
+                        <span class="skill-tag">Spanish</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 class="card-title">About Me</h2>
+                    <p class="about-text">
+                        Passionate about sharing knowledge and learning new skills. 
+                        I've been coding for 5 years and playing guitar for 10 years. 
+                        I believe everyone has something valuable to teach and learn.
+                    </p>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="tabs">
+                    <button class="tab active">Teaching Sessions</button>
+                    <button class="tab">Learning Sessions</button>
+                </div>
+
+                <div class="session-item">
+                    <div class="session-image">💻</div>
+                    <div class="session-details">
+                        <h3 class="session-title">Introduction to JavaScript</h3>
+                        <p class="session-description">
+                            Learn the fundamentals of JavaScript programming, including variables, 
+                            functions, and DOM manipulation. Perfect for beginners!
+                        </p>
+                        <div class="session-meta">
+                            <span>⏱️ 1 hour</span>
+                            <span>👥 15 students</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="session-item">
+                    <div class="session-image">🎸</div>
+                    <div class="session-details">
+                        <h3 class="session-title">Guitar Basics for Beginners</h3>
+                        <p class="session-description">
+                            Start your guitar journey with proper technique, basic chords, 
+                            and simple songs. No prior experience needed!
+                        </p>
+                        <div class="session-meta">
+                            <span>⏱️ 45 minutes</span>
+                            <span>👥 23 students</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="session-item">
+                    <div class="session-image">🎨</div>
+                    <div class="session-details">
+                        <h3 class="session-title">Responsive Web Design</h3>
+                        <p class="session-description">
+                            Master CSS Grid, Flexbox, and media queries to create beautiful 
+                            websites that work on any device.
+                        </p>
+                        <div class="session-meta">
+                            <span>⏱️ 1.5 hours</span>
+                            <span>👥 12 students</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

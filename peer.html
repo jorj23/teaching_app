@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turo ko, Turo mo - peer search</title>
+    <link rel="stylesheet" href="css/peerStyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-img">TK</div>
+                <div class="logo-text">Turo ko, Turo mo</div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="skill.html" class="nav-link">
+                        <i class="fa-solid fa-book-open nav-icon"></i>
+                        <span>My Skills</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="teaching.html" class="nav-link">
+                        <i class="fa-solid fa-graduation-cap nav-icon"></i>
+                        <span>Teaching</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="community.html" class="nav-link active">
+                        <i class="fa-solid fa-users nav-icon"></i>
+                        <span>Community</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="sessions.html" class="nav-link">
+                        <i class="fa-solid fa-calendar-days nav-icon"></i>
+                        <span>Sessions</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fa-solid fa-gear nav-icon"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input type="text" placeholder="Search skills, peers...">
+                </div>
+                <div><a href="profile.html" class="profile-btn"><i class="fa-solid fa-user"></i></a></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="header">
+            <div class="welcome-text">
+                <h1>Search Peers</h1>
+                <p>Find fellow students to teach or learn with.</p>
+            </div>
+        </div>
+
+        <div class="search-results-container">
+            <div class="card">
+                <h3 class="card-title">Found Peers (2)</h3>
+                
+                <div class="peer-list">
+                    <div class="peer-item">
+                        <div class="peer-avatar">AH</div>
+                        <div class="peer-info">
+                            <h4 class="peer-name">Arian Huertas</h4>
+                            <p class="peer-skills">Teaches: **Data Analysis, Python** | Wants to Learn: **Creative Writing**</p>
+                        </div>
+                        <a href="profile-arian.html" class="peer-action-btn">
+                            View Profile <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="peer-item">
+                        <div class="peer-avatar">JS</div>
+                        <div class="peer-info">
+                            <h4 class="peer-name">Jubal Sison</h4>
+                            <p class="peer-skills">Teaches: **Guitar, Music Theory** | Wants to Learn: **Web Development**</p>
+                        </div>
+                        <a href="profile-jubal.html" class="peer-action-btn">
+                            View Profile <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <p class="no-results" style="margin-top: 20px;">
+                    *In a real application, more peers would be shown here.*
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

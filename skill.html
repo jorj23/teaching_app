@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turo ko, Turo mo - My Skills</title>
+  <!-- Link to external CSS file (assuming it still exists, just not provided here) -->
+  <link rel="stylesheet" href="css/skillStyle.css">
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-img">TK</div>
+        <div class="logo-text">Turo ko, Turo mo</div>
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="dashboard.html" class="nav-link">
+            <i class="fa-solid fa-house nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="skill.html" class="nav-link active">
+            <i class="fa-solid fa-book-open nav-icon"></i>
+            <span>My Skills</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="teaching.html" class="nav-link">
+            <i class="fa-solid fa-graduation-cap nav-icon"></i>
+            <span>Teaching</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="community.html" class="nav-link">
+            <i class="fa-solid fa-users nav-icon"></i>
+            <span>Community</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="sessions.html" class="nav-link">
+            <i class="fa-solid fa-calendar-days nav-icon"></i>
+            <span>Sessions</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="settings.html" class="nav-link">
+            <i class="fa-solid fa-gear nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <i class="fa-solid fa-search search-icon"></i>
+          <input type="text" placeholder="Search skills, peers...">
+        </div>
+         <div><a href="profile.html" class="profile-btn"><i class="fa-solid fa-user"></i></a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Welcome Banner (using .header class for styling) -->
+    <div class="header">
+      <div class="welcome-text">
+        <h1>My Skills</h1>
+        <p>Manage the skills you offer, the skills you're learning, and discover new ones.</p>
+      </div>
+    </div>
+
+    <!-- Quick Actions for Skills Page -->
+    <div class="quick-actions-skills">
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-plus-circle"></i></div>
+          <div class="action-btn-text">Add a Skill to Teach</div>
+        </button>
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <div class="action-btn-text">Add a Skill to Learn</div>
+        </button>
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <div class="action-btn-text">Explore All Skills</div>
+        </button>
+    </div>
+
+    <!-- Skills Offered Section -->
+    <div class="skills-section">
+      <h2>Skills I Can Teach</h2>
+      <div class="skill-card-grid">
+        <!-- Example Skill Card (Repeat for each skill offered) -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <h3>Web Development Basics</h3>
+            <div class="skill-card-icon icon-blue"><i class="fa-solid fa-laptop-code"></i></div>
+          </div>
+          <p>Proficient in HTML, CSS, and basic JavaScript. Can help with responsive design principles and static website creation.</p>
+          <div class="skill-tags">
+            <span class="tag tag-primary">HTML</span>
+            <span class="tag tag-primary">CSS</span>
+            <span class="tag tag-primary">JavaScript</span>
+            <span class="tag tag-status-available">Available</span>
+          </div>
+          <div class="skill-actions">
+            <button class="btn btn-secondary">Edit Skill</button>
+            <button class="btn btn-danger">Remove</button>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <h3>Academic Writing</h3>
+            <div class="skill-card-icon icon-purple"><i class="fa-solid fa-pen-fancy"></i></div>
+          </div>
+          <p>Experienced in structuring essays, research papers, and crafting clear, concise academic arguments.</p>
+          <div class="skill-tags">
+            <span class="tag tag-secondary">Essays</span>
+            <span class="tag tag-secondary">Research Papers</span>
+            <span class="tag tag-status-available">Available</span>
+          </div>
+          <div class="skill-actions">
+            <button class="btn btn-secondary">Edit Skill</button>
+            <button class="btn btn-danger">Remove</button>
+          </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-card-header">
+              <h3>Photography Basics</h3>
+              <div class="skill-card-icon icon-orange"><i class="fa-solid fa-camera-retro"></i></div>
+            </div>
+            <p>Understanding of composition, lighting, and basic photo editing techniques using free tools.</p>
+            <div class="skill-tags">
+              <span class="tag tag-tertiary">Composition</span>
+              <span class="tag tag-tertiary">Lighting</span>
+              <span class="tag tag-status-available">Available</span>
+            </div>
+            <div class="skill-actions">
+              <button class="btn btn-secondary">Edit Skill</button>
+              <button class="btn btn-danger">Remove</button>
+            </div>
+          </div>
+
+      </div>
+    </div>
+
+    <!-- Skills I'm Learning Section -->
+    <div class="skills-section">
+      <h2>Skills I'm Learning</h2>
+      <div class="skill-card-grid">
+        <!-- Example Learning Skill Card -->
+        <div class="skill-card learning">
+          <div class="skill-card-header">
+            <h3>Data Analysis with Python</h3>
+            <div class="skill-card-icon icon-green"><i class="fa-solid fa-chart-line"></i></div>
+          </div>
+          <p>Currently learning data manipulation with Pandas, data visualization with Matplotlib/Seaborn.</p>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Python</span>
+            <span class="tag tag-primary">Pandas</span>
+            <span class="tag tag-status-progress">In Progress</span>
+          </div>
+          <div class="skill-actions">
+            <button class="btn btn-secondary">View Progress</button>
+            <button class="btn btn-info">Find Mentor</button>
+          </div>
+        </div>
+
+        <div class="skill-card learning">
+          <div class="skill-card-header">
+            <h3>Spanish Conversation</h3>
+            <div class="skill-card-icon icon-red"><i class="fa-solid fa-language"></i></div>
+          </div>
+          <p>Practicing conversational Spanish. Looking for peers to practice speaking with.</p>
+          <div class="skill-tags">
+            <span class="tag tag-secondary">Spanish</span>
+            <span class="tag tag-secondary">Conversation</span>
+            <span class="tag tag-status-progress">In Progress</span>
+          </div>
+          <div class="skill-actions">
+            <button class="btn btn-secondary">View Progress</button>
+            <button class="btn btn-info">Find Practice Partner</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Suggested Skills Section -->
+    <div class="skills-section">
+      <h2>Discover New Skills</h2>
+      <p>Explore popular skills or skills recommended for you based on your profile.</p>
+      <div class="skill-card-grid">
+        <div class="skill-card suggested">
+          <div class="skill-card-header">
+            <h3>Public Speaking</h3>
+            <div class="skill-card-icon icon-purple"><i class="fa-solid fa-microphone-alt"></i></div>
+          </div>
+          <p>Develop confidence and effective communication techniques for presentations and group discussions.</p>
+          <div class="skill-tags">
+            <span class="tag tag-tertiary">Communication</span>
+            <span class="tag tag-tertiary">Presentation</span>
+            <span class="tag tag-status-new">New</span>
+          </div>
+          <div class="skill-actions">
+            <button class="btn btn-primary">Start Learning</button>
+            <button class="btn btn-info">Find a Peer</button>
+          </div>
+        </div>
+
+        <div class="skill-card suggested">
+          <div class="skill-card-header">
+            <h3>Video Editing Basics</h3>
+            <div class="skill-card-icon icon-red"><i class="fa-solid fa-film"></i></div>
+          </div>
+          <p>Learn the fundamentals of video editing using accessible software like DaVinci Resolve or CapCut.</p>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Video Production</span>
+            <span class="tag tag-primary">Editing</span>
+            <span class="tag tag-status-trending">Trending</span>
+          </div>
+          <div class="skill-actions">
+            <button class="btn btn-primary">Start Learning</button>
+            <button class="btn btn-info">Explore Resources</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</body>
+</html>

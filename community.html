@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>Turo ko, Turo mo - community</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="css/communityStyle.css">
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-img">TK</div>
+        <div class="logo-text">Turo ko, Turo mo</div>
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="dashboard.html" class="nav-link">
+            <i class="fa-solid fa-house nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="skill.html" class="nav-link">
+            <i class="fa-solid fa-book-open nav-icon"></i>
+            <span>My Skills</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="teaching.html" class="nav-link">
+            <i class="fa-solid fa-graduation-cap nav-icon"></i>
+            <span>Teaching</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="community.html" class="nav-link active">
+            <i class="fa-solid fa-users nav-icon"></i>
+            <span>Community</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="sessions.html" class="nav-link">
+            <i class="fa-solid fa-calendar-days nav-icon"></i>
+            <span>Sessions</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="settings.html" class="nav-link">
+            <i class="fa-solid fa-gear nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <i class="fa-solid fa-search search-icon"></i>
+          <input type="text" placeholder="Search members...">
+        </div>
+         <div><a href="profile.html" class="profile-btn"><i class="fa-solid fa-user"></i></a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Page Header -->
+    <div class="header">
+      <div class="welcome-text">
+        <h1>Community Members</h1>
+        <p>Connect with peers who teach and learn together</p>
+      </div>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">48</div>
+            <div class="stat-label">Active Teachers</div>
+          </div>
+          <div class="stat-icon icon-purple"><i class="fa-solid fa-chalkboard-user"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">62</div>
+            <div class="stat-label">Active Learners</div>
+          </div>
+          <div class="stat-icon icon-green"><i class="fa-solid fa-book-reader"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">35</div>
+            <div class="stat-label">Skills Available</div>
+          </div>
+          <div class="stat-icon icon-orange"><i class="fa-solid fa-lightbulb"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">156</div>
+            <div class="stat-label">Connections Made</div>
+          </div>
+          <div class="stat-icon icon-blue"><i class="fa-solid fa-handshake"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filter Actions -->
+    <div class="card" style="margin-bottom: 20px;">
+      <div class="quick-actions">
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-users"></i></div>
+          <div class="action-btn-text">All Members</div>
+        </button>
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <div class="action-btn-text">Teaching</div>
+        </button>
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-book-open"></i></div>
+          <div class="action-btn-text">Learning</div>
+        </button>
+        <button class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-star"></i></div>
+          <div class="action-btn-text">Top Rated</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Community Members Grid -->
+    <div class="content-row" style="grid-template-columns: 1fr 1fr;">
+      <!-- Teachers Section -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">People Teaching Skills</h3>
+          <a href="#" class="view-all">View All →</a>
+        </div>
+        
+        <div class="activity-list">
+          <!-- Teacher 1 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-purple"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Sarah Martinez</h4>
+              <p>Teaching: Web Development, JavaScript</p>
+              <div style="margin-top: 8px;">
+                <span class="skill-badge badge-teaching">Available</span>
+                <span class="skill-badge badge-high-demand" style="margin-left: 8px;">⭐ 4.9</span>
+              </div>
+            </div>
+            <button class="action-btn" style="margin-left: auto; width: 120px; padding: 10px;">
+              <div class="action-btn-text">Connect</div>
+            </button>
+          </div>
+
+          <!-- Teacher 2 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-green"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>James Chen</h4>
+              <p>Teaching: Python, Data Analysis</p>
+              <div style="margin-top: 8px;">
+                <span class="skill-badge badge-teaching">Available</span>
+                <span class="skill-badge badge-high-demand" style="margin-left: 8px;">⭐ 4.8</span>
+              </div>
+            </div>
+            <button class="action-btn" style="margin-left: auto; width: 120px; padding: 10px;">
+              <div class="action-btn-text">Connect</div>
+            </button>
+          </div>
+
+          <!-- Teacher 3 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Emma Johnson</h4>
+              <p>Teaching: Creative Writing, Poetry</p>
+              <div style="margin-top: 8px;">
+                <span class="skill-badge badge-teaching">Available</span>
+                <span class="skill-badge badge-high-demand" style="margin-left: 8px;">⭐ 5.0</span>
+              </div>
+            </div>
+            <button class="action-btn" style="margin-left: auto; width: 120px; padding: 10px;">
+              <div class="action-btn-text">Connect</div>
+            </button>
+          </div>
+
+          <!-- Teacher 4 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-blue"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Michael Brown</h4>
+              <p>Teaching: Photography, Video Editing</p>
+              <div style="margin-top: 8px;">
+                <span class="skill-badge badge-popular">Busy</span>
+                <span class="skill-badge badge-high-demand" style="margin-left: 8px;">⭐ 4.7</span>
+              </div>
+            </div>
+            <button class="action-btn" style="margin-left: auto; width: 120px; padding: 10px;">
+              <div class="action-btn-text">Connect</div>
+            </button>
+          </div>
+
+          <!-- Teacher 5 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-purple"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Sophia Lee</h4>
+              <p>Teaching: Spanish, French Conversation</p>
+              <div style="margin-top: 8px;">
+                <span class="skill-badge badge-teaching">Available</span>
+                <span class="skill-badge badge-high-demand" style="margin-left: 8px;">⭐ 4.9</span>
+              </div>
+            </div>
+            <button class="action-btn" style="margin-left: auto; width: 120px; padding: 10px;">
+              <div class="action-btn-text">Connect</div>
+            </button>
+          </div>
+
+          <!-- Teacher 6 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-green"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Ryan Cooper</h4>
+              <p>Teaching: Graphic Design, UI/UX</p>
+              <div style="margin-top: 8px;">
+                <span class="skill-badge badge-teaching">Available</span>
+                <span class="skill-badge badge-trending" style="margin-left: 8px;">⭐ 4.6</span>
+              </div>
+            </div>
+            <button class="action-btn" style="margin-left: auto; width: 120px; padding: 10px;">
+              <div class="action-btn-text">Connect</div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Learners Section -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">People Looking to Learn</h3>
+          <a href="#" class="view-all">View All →</a>
+        </div>
+        
+        <div class="activity-list">
+          <!-- Learner 1 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Alex Rodriguez</h4>
+              <p>Wants: Machine Learning, AI</p>
+              <span class="skill-badge badge-learning" style="margin-top: 8px;">Seeking Teacher</span>
+            </div>
+          </div>
+
+          <!-- Learner 2 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-blue"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Jessica Williams</h4>
+              <p>Wants: Graphic Design, UI/UX</p>
+              <span class="skill-badge badge-learning" style="margin-top: 8px;">Seeking Teacher</span>
+            </div>
+          </div>
+
+          <!-- Learner 3 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-green"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>David Kim</h4>
+              <p>Wants: Guitar, Music Theory</p>
+              <span class="skill-badge badge-learning" style="margin-top: 8px;">Seeking Teacher</span>
+            </div>
+          </div>
+
+          <!-- Learner 4 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-purple"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Olivia Taylor</h4>
+              <p>Wants: Public Speaking, Debate</p>
+              <span class="skill-badge badge-learning" style="margin-top: 8px;">Seeking Teacher</span>
+            </div>
+          </div>
+
+          <!-- Learner 5 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Daniel Garcia</h4>
+              <p>Wants: Mobile App Development</p>
+              <span class="skill-badge badge-new" style="margin-top: 8px;">New Member</span>
+            </div>
+          </div>
+
+          <!-- Learner 6 -->
+          <div class="activity-item">
+            <div class="activity-icon icon-blue"><i class="fa-solid fa-user-circle"></i></div>
+            <div class="activity-content">
+              <h4>Lisa Park</h4>
+              <p>Wants: Advanced Python, Django</p>
+              <span class="skill-badge badge-learning" style="margin-top: 8px;">Seeking Teacher</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recommended Matches Section -->
+    <div class="card" style="margin-top: 20px;">
+      <div class="card-header">
+        <h3 class="card-title">Recommended Matches for You</h3>
+      </div>
+      <div class="skills-list">
+        <div class="skill-item">
+          <div class="skill-info">
+            <h4>Carlos Santos wants to learn Web Development</h4>
+            <p>You teach Web Development - Connect to help!</p>
+          </div>
+          <span class="skill-badge badge-high-demand">90% Match</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <h4>Lisa Park teaches Advanced Python</h4>
+            <p>You're learning Python - This could be helpful!</p>
+          </div>
+          <span class="skill-badge badge-popular">85% Match</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <h4>Ryan Cooper wants to learn Data Visualization</h4>
+            <p>Your skills align with their learning goals</p>
+          </div>
+          <span class="skill-badge badge-trending">80% Match</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

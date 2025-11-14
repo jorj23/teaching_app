@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turo ko, Turo mo - Sessions</title>
+    <link rel="stylesheet" href="css/sessionsStyle.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-img">TK</div>
+                <div class="logo-text">Turo ko, Turo mo</div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="skill.html" class="nav-link">
+                        <i class="fa-solid fa-book-open nav-icon"></i>
+                        <span>My Skills</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="teaching.html" class="nav-link">
+                        <i class="fa-solid fa-graduation-cap nav-icon"></i>
+                        <span>Teaching</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="community.html" class="nav-link">
+                        <i class="fa-solid fa-users nav-icon"></i>
+                        <span>Community</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="sessions.html" class="nav-link active">
+                        <i class="fa-solid fa-calendar-days nav-icon"></i>
+                        <span>Sessions</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fa-solid fa-gear nav-icon"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <i class="fa-solid fa-search search-icon"></i>
+                    <input type="text" placeholder="Search skills, users...">
+                </div>
+                <div class="profile-btn"><i class="fa-solid fa-user"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="header">
+            <div class="welcome-text">
+                <h1>My Sessions</h1>
+                <p>Manage your teaching and learning sessions</p>
+            </div>
+            <button class="btn-primary">
+                <i class="fa-solid fa-plus"></i> Schedule New Session
+            </button>
+        </div>
+
+        <div class="sessions-container">
+            <div class="sessions-section">
+                <h3 class="section-title">Upcoming Sessions</h3>
+                
+                <a href="#" class="session-item">
+                    <div class="session-item-icon teaching">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div class="session-item-content">
+                        <div class="session-header">
+                            <h4>Web Development Basics</h4>
+                            <span class="session-badge badge-teaching">Teaching</span>
+                        </div>
+                        <p class="session-participant">
+                            <i class="fa-solid fa-user"></i> With Maria Santos
+                        </p>
+                        <p class="session-datetime">
+                            <i class="fa-solid fa-calendar"></i> Tomorrow, 2:00 PM - 3:30 PM
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right session-item-arrow"></i>
+                </a>
+
+                <a href="#" class="session-item">
+                    <div class="session-item-icon learning">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div class="session-item-content">
+                        <div class="session-header">
+                            <h4>Photography Fundamentals</h4>
+                            <span class="session-badge badge-learning">Learning</span>
+                        </div>
+                        <p class="session-participant">
+                            <i class="fa-solid fa-user"></i> With John Reyes
+                        </p>
+                        <p class="session-datetime">
+                            <i class="fa-solid fa-calendar"></i> Dec 25, 10:00 AM - 11:00 AM
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right session-item-arrow"></i>
+                </a>
+            </div>
+
+            <div class="sessions-section">
+                <h3 class="section-title">Session Requests</h3>
+                
+                <a href="#" class="session-item">
+                    <div class="session-item-icon request">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div class="session-item-content">
+                        <div class="session-header">
+                            <h4>Request to Learn Guitar</h4>
+                            <span class="session-badge badge-pending">Pending</span>
+                        </div>
+                        <p class="session-participant">
+                            <i class="fa-solid fa-user"></i> From Anna Garcia
+                        </p>
+                        <p class="session-datetime">
+                            <i class="fa-solid fa-calendar"></i> Preferred: Dec 28, 3:00 PM
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right session-item-arrow"></i>
+                </a>
+            </div>
+
+            <div class="sessions-section">
+                <h3 class="section-title">Completed Sessions</h3>
+                
+                <a href="#" class="session-item">
+                    <div class="session-item-icon completed">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div class="session-item-content">
+                        <div class="session-header">
+                            <h4>HTML & CSS Basics</h4>
+                            <span class="session-badge badge-completed">Completed</span>
+                        </div>
+                        <p class="session-participant">
+                            <i class="fa-solid fa-user"></i> With Lisa Tan
+                        </p>
+                        <p class="session-datetime">
+                            <i class="fa-solid fa-calendar"></i> Dec 20, 2:00 PM - 3:00 PM
+                        </p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right session-item-arrow"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

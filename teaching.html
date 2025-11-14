@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turo ko, Turo mo - Teaching</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="css/teachingStyle.css">
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-img">TK</div>
+        <div class="logo-text">Turo ko, Turo mo</div>
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="dashboard.html" class="nav-link">
+            <i class="fa-solid fa-house nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="skill.html" class="nav-link">
+            <i class="fa-solid fa-book-open nav-icon"></i>
+            <span>My Skills</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="teaching.html" class="nav-link active">
+            <i class="fa-solid fa-graduation-cap nav-icon"></i>
+            <span>Teaching</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="community.html" class="nav-link">
+            <i class="fa-solid fa-users nav-icon"></i>
+            <span>Community</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="sessions.html" class="nav-link">
+            <i class="fa-solid fa-calendar-days nav-icon"></i>
+            <span>Sessions</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="settings.html" class="nav-link">
+            <i class="fa-solid fa-gear nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <i class="fa-solid fa-search search-icon"></i>
+          <input type="text" placeholder="Search skills, peers...">
+        </div>
+         <div><a href="profile.html" class="profile-btn"><i class="fa-solid fa-user"></i></a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Page Header -->
+    <div class="header">
+      <div class="welcome-text">
+        <h1>My Teachings</h1>
+        <p>Manage your skills, students, and teaching sessions all in one place.</p>
+      </div>
+    </div>
+
+    <!-- Teaching Stats Grid -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">5</div>
+            <div class="stat-label">Skills Teaching</div>
+          </div>
+          <div class="stat-icon icon-purple"><i class="fa-solid fa-chalkboard-user"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">28</div>
+            <div class="stat-label">Active Students</div>
+          </div>
+          <div class="stat-icon icon-green"><i class="fa-solid fa-user-graduate"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">42</div>
+            <div class="stat-label">Sessions Completed</div>
+          </div>
+          <div class="stat-icon icon-orange"><i class="fa-solid fa-check-circle"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">4.8</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+          <div class="stat-icon icon-blue"><i class="fa-solid fa-star"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content Row -->
+    <div class="content-row">
+      <!-- Skills You're Teaching -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Skills You're Teaching</h3>
+          <a href="add-skill.html" class="view-all">+ Add New Skill</a>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Web Development</h4>
+              <p>12 Students • Next: Today 3:00 PM</p>
+            </div>
+            <span class="skill-badge badge-teaching badge-high-demand">Active</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Python Programming</h4>
+              <p>8 Students • Next: Tomorrow 2:00 PM</p>
+            </div>
+            <span class="skill-badge badge-teaching badge-high-demand">Active</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Digital Marketing</h4>
+              <p>5 Students • Next: Wed 4:00 PM</p>
+            </div>
+            <span class="skill-badge badge-teaching badge-trending">Active</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Graphic Design</h4>
+              <p>3 Students • Next: Thu 1:00 PM</p>
+            </div>
+            <span class="skill-badge badge-learning badge-new">New</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Content Writing</h4>
+              <p>No sessions scheduled</p>
+            </div>
+            <span class="skill-badge badge-learning badge-popular">Inactive</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Upcoming Teaching Sessions & Requests -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Upcoming Teaching Sessions</h3>
+          <a href="sessions.html" class="view-all">View All →</a>
+        </div>
+        
+        <div class="activity-list" style="margin-bottom: 30px;">
+          <div class="activity-item">
+            <div class="activity-icon icon-purple"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="activity-content">
+              <h4>Web Development - Intro to React</h4>
+              <p>Today, 3:00 PM • Room 201 • 4 Students</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-green"><i class="fa-brands fa-python"></i></div>
+            <div class="activity-content">
+              <h4>Python Programming - Data Structures</h4>
+              <p>Tomorrow, 2:00 PM • Online • 6 Students</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-bullhorn"></i></div>
+            <div class="activity-content">
+              <h4>Digital Marketing - SEO Basics</h4>
+              <p>Wednesday, 4:00 PM • Room 305 • 5 Students</p>
+            </div>
+          </div>
+        </div>
+
+        <h4 style="margin-top: 0; margin-bottom: 15px; color: #4a5568;">Pending Student Requests</h4>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-icon icon-blue"><i class="fa-solid fa-user-clock"></i></div>
+            <div class="activity-content">
+              <h4>Sarah Johnson - Web Development</h4>
+              <p>Requested: Friday, 5:00 PM • Online</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-blue"><i class="fa-solid fa-user-clock"></i></div>
+            <div class="activity-content">
+              <h4>Mike Chen - Python Programming</h4>
+              <p>Requested: Saturday, 10:00 AM • Room 102</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Reviews & Quick Actions -->
+    <div class="content-row">
+      <!-- Recent Student Reviews -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Recent Student Reviews</h3>
+          <a href="reviews.html" class="view-all">View All →</a>
+        </div>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-star"></i></div>
+            <div class="activity-content">
+              <h4>Emily Davis - Web Development</h4>
+              <p>⭐⭐⭐⭐⭐ "Great teacher! Very patient and explains concepts clearly."</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-star"></i></div>
+            <div class="activity-content">
+              <h4>Alex Turner - Python Programming</h4>
+              <p>⭐⭐⭐⭐⭐ "Helped me understand complex topics easily. Highly recommend!"</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-star"></i></div>
+            <div class="activity-content">
+              <h4>Lisa Wong - Digital Marketing</h4>
+              <p>⭐⭐⭐⭐ "Very knowledgeable and provides practical examples."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teaching Quick Actions -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Quick Actions</h3>
+        </div>
+        
+        <div class="quick-actions" style="margin-bottom: 30px;">
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-plus-circle"></i></div>
+            <div class="action-btn-text">Add New Skill</div>
+          </button>
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-calendar-plus"></i></div>
+            <div class="action-btn-text">Create Session</div>
+          </button>
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-user-check"></i></div>
+            <div class="action-btn-text">Manage Students</div>
+          </button>
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="action-btn-text">View Analytics</div>
+          </button>
+        </div>
+
+        <h4 style="margin-top: 0; margin-bottom: 15px; color: #4a5568;">Teaching Tips</h4>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-icon icon-green"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="activity-content">
+              <h4>Prepare Materials in Advance</h4>
+              <p>Have your slides, code examples, and resources ready before each session.</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-purple"><i class="fa-solid fa-comments"></i></div>
+            <div class="activity-content">
+              <h4>Encourage Questions</h4>
+              <p>Create an open environment where students feel comfortable asking questions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</body>
+</html>

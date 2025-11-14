@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turo ko, Turo mo - dashboard</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="css/dashboardStyle.css">
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-img">TK</div>
+        <div class="logo-text">Turo ko, Turo mo</div>
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="dashboard.html" class="nav-link active">
+            <i class="fa-solid fa-house nav-icon"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="skill.html" class="nav-link">
+            <i class="fa-solid fa-book-open nav-icon"></i>
+            <span>My Skills</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="teaching.html" class="nav-link">
+            <i class="fa-solid fa-graduation-cap nav-icon"></i>
+            <span>Teaching</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="community.html" class="nav-link">
+            <i class="fa-solid fa-users nav-icon"></i>
+            <span>Community</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="sessions.html" class="nav-link">
+            <i class="fa-solid fa-calendar-days nav-icon"></i>
+            <span>Sessions</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="settings.html" class="nav-link">
+            <i class="fa-solid fa-gear nav-icon"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-box">
+          <i class="fa-solid fa-search search-icon"></i>
+          <input type="text" placeholder="Search skills, peers...">
+        </div>
+        <div><a href="profile.html" class="profile-btn"><i class="fa-solid fa-user"></i></a></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Welcome Banner (using .header class for styling) -->
+    <div class="header">
+      <div class="welcome-text">
+        <h1>Welcome to Turo ko, turo mo!</h1>
+        <p>Your platform to share, learn, and grow with fellow students.</p>
+      </div>
+    </div>
+
+    <!-- Key Stats Grid -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">18</div>
+            <div class="stat-label">Skills Offered</div>
+          </div>
+          <div class="stat-icon icon-purple"><i class="fa-solid fa-handshake"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">12</div>
+            <div class="stat-label">Skills Acquired</div>
+          </div>
+          <div class="stat-icon icon-green"><i class="fa-solid fa-lightbulb"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">75</div>
+            <div class="stat-label">Community Members</div>
+          </div>
+          <div class="stat-icon icon-orange"><i class="fa-solid fa-users"></i></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-header">
+          <div>
+            <div class="stat-value">40</div>
+            <div class="stat-label">Active Sessions</div>
+          </div>
+          <div class="stat-icon icon-blue"><i class="fa-solid fa-calendar-alt"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content Row for Featured Skills and Learning Paths -->
+    <div class="content-row">
+      <!-- Featured Skills Section -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Popular Skills to Learn or Teach</h3>
+          <a href="explore-skills.html" class="view-all">Explore All →</a>
+        </div>
+        <div class="skills-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Web Development</h4>
+              <p>HTML, CSS, JavaScript</p>
+            </div>
+            <span class="skill-badge badge-teaching badge-high-demand">High Demand</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Creative Writing</h4>
+              <p>Fiction, Essays, Poetry</p>
+            </div>
+            <span class="skill-badge badge-learning badge-popular">Popular</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Data Analysis</h4>
+              <p>Python, R, Excel</p>
+            </div>
+            <span class="skill-badge badge-teaching badge-in-focus">In Focus</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Spanish Conversation</h4>
+              <p>Beginner to Advanced</p>
+            </div>
+            <span class="skill-badge badge-learning badge-new">New</span>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Photography Basics</h4>
+              <p>Composition, Editing</p>
+            </div>
+            <span class="skill-badge badge-teaching badge-trending">Trending</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Actions / Learning Paths (combined into one for this layout) -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Your Learning & Actions</h3>
+          <a href="learning-paths.html" class="view-all">View All →</a>
+        </div>
+        
+        <h4 style="margin-top: 0; margin-bottom: 15px; color: #4a5568;">Quick Actions</h4>
+        <div class="quick-actions" style="margin-bottom: 30px;">
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-plus-circle"></i></div>
+            <div class="action-btn-text">Offer New Skill</div>
+          </button>
+          <a href="peer.html" class="action-btn">
+          <div class="action-btn-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <div class="action-btn-text">Find a Peer</div></a>
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-calendar-plus"></i></div>
+            <div class="action-btn-text">Schedule Session</div>
+          </button>
+          <button class="action-btn">
+            <div class="action-btn-icon"><i class="fa-solid fa-comments"></i></div>
+            <div class="action-btn-text">Join Community</div>
+          </button>
+        </div>
+
+        <h4 style="margin-top: 0; margin-bottom: 15px; color: #4a5568;">Upcoming Sessions</h4>
+        <div class="activity-list"> <!-- Re-using activity-list for session styling -->
+          <div class="activity-item">
+            <div class="activity-icon icon-orange"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div class="activity-content">
+              <h4>Python Basics Review</h4>
+              <p>Today, 3:00 PM with Alex (Room 201)</p>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-icon icon-green"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="activity-content">
+              <h4>Essay Writing Workshop</h4>
+              <p>Tomorrow, 10:00 AM with Dr. Lee (Online)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</body>
+</html>
